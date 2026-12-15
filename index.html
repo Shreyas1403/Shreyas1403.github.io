@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shreyas Dumbhare — Portfolio</title>
-<meta name="claude:search" content="A professional personal portfolio website for a prompt engineer and backend developer. Visitors read about the person, their experience, projects with live links, skills and contact details. It has a clean modern look with a code-window hero, smooth scroll animations and hover effects. Also known as a developer portfolio, personal site or online resume.">
+<meta name="description" content="Shreyas Dumbhare — Associate Prompt Engineer at Zensar Technologies (NVIDIA account). Generative AI, LLM evaluation, agentic AI and AWS cloud.">
+<meta name="claude:search" content="A professional personal portfolio website for a prompt engineer working in generative AI and AWS cloud. Visitors read about the person, their experience, projects, skills, certifications, achievements and contact details. It has a clean modern look with a code-window hero, smooth scroll animations and hover effects. Also known as a developer portfolio, personal site or online resume.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
@@ -37,13 +38,13 @@ header.sc{border-bottom-color:var(--line)}
 .logo{font:800 20px Manrope,sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
 .logo i{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--ink);color:var(--bg);font-style:normal;font-size:15px;transition:transform .4s}
 .logo:hover i{transform:rotate(-8deg) scale(1.08)}
-.links{display:flex;gap:6px;align-items:center}
-.links a{position:relative;text-decoration:none;font-weight:500;padding:10px 14px;color:var(--soft);transition:color .25s}
-.links a::after{content:"";position:absolute;left:14px;right:14px;bottom:4px;height:2px;background:var(--ac);transform:scaleX(0);transform-origin:right;transition:transform .35s}
+.links{display:flex;gap:2px;align-items:center}
+.links a{position:relative;text-decoration:none;font-weight:500;padding:10px 12px;color:var(--soft);transition:color .25s}
+.links a::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:2px;background:var(--ac);transform:scaleX(0);transform-origin:right;transition:transform .35s}
 .links a:hover{color:var(--ink)}
 .links a:hover::after{transform:scaleX(1);transform-origin:left}
 #menu{display:none;background:none;border:1px solid var(--line);color:var(--ink);border-radius:10px;font:600 15px Inter,sans-serif;padding:8px 16px;min-height:44px;cursor:pointer}
-@media(max-width:760px){
+@media(max-width:860px){
 #menu{display:block}
 .links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px 16px}
 .links.open{display:flex}
@@ -59,7 +60,7 @@ header.sc{border-bottom-color:var(--line)}
       <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
-      <a href="#activities">Activities</a>
+      <a href="#certifications">Certifications</a>
       <a href="#contact">Contact</a>
     </div>
   </nav>
@@ -102,7 +103,7 @@ header.sc{border-bottom-color:var(--line)}
       <div class="kick rv">Hello, I'm</div>
       <h1 class="rv" style="--d:.08s">Shreyas <span>Dumbhare</span></h1>
       <div class="role rv" style="--d:.16s">Associate Prompt Engineer at Zensar Technologies</div>
-      <p class="lead rv" style="--d:.24s">I design and test prompts for large language models on the NVIDIA client account, and I build cloud backends with Python, Django and AWS.</p>
+      <p class="lead rv" style="--d:.24s">I work on the NVIDIA account, designing prompt workflows and evaluating LLM outputs for enterprise Generative AI. I also build agentic AI systems and serverless backends on AWS.</p>
       <div class="btns rv" style="--d:.32s">
         <a class="btn main" href="#projects">View my work <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
         <a class="btn" href="#contact">Contact me</a>
@@ -110,13 +111,13 @@ header.sc{border-bottom-color:var(--line)}
     </div>
     <div class="code rv" style="--d:.2s" aria-label="Code window introducing Shreyas">
       <div class="top"><i></i><i></i><i></i><span>shreyas.py</span></div>
-<pre><span class="k">class</span> <span class="f">Engineer</span>:
+<pre><span class="k">class</span> <span class="f">PromptEngineer</span>:
     name    = <span class="s">"Shreyas Dumbhare"</span>
-    role    = <span class="s">"Associate Prompt Engineer"</span>
     company = <span class="s">"Zensar Technologies"</span>
     client  = <span class="s">"NVIDIA"</span>
-    stack   = [<span class="s">"Python"</span>, <span class="s">"Django"</span>,
-               <span class="s">"AWS"</span>, <span class="s">"GenAI"</span>]
+    focus   = [<span class="s">"GenAI"</span>, <span class="s">"LLM Eval"</span>,
+               <span class="s">"Agentic AI"</span>, <span class="s">"AWS"</span>]
+    certs   = <span class="s">"AWS GenAI Dev · Pro"</span>
 
     <span class="k">def</span> <span class="f">build</span>(self, idea):
         <span class="c"># prompt → agent → cloud</span>
@@ -131,7 +132,7 @@ header.sc{border-bottom-color:var(--line)}
 .about p{font-size:17px;margin:0 0 16px;max-width:62ch;color:var(--soft)}
 .about p b{color:var(--ink);font-weight:600}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
-.fact{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;transition:transform .4s,box-shadow .4s,border-color .4s}
+.fact{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;transition:transform .4s,box-shadow .4s,border-color .4s}
 .fact:hover{transform:translateY(-6px);border-color:var(--ac);box-shadow:0 20px 40px -20px color-mix(in srgb,var(--ac) 45%,transparent)}
 .fact b{display:block;font:800 clamp(28px,3.4vw,38px)/1.1 Manrope,sans-serif}
 .fact span{color:var(--soft);font-size:14px}
@@ -142,12 +143,12 @@ header.sc{border-bottom-color:var(--line)}
   <div class="wrap">
     <div class="rv"><div class="kick">About</div><h2>Where AI meets the cloud</h2></div>
     <div>
-      <p class="rv">I'm a <b>Prompt Engineer</b> at <b>Zensar Technologies</b>, working on the <b>NVIDIA</b> client account. I write and test prompts for large language models and make sure model answers are clear, correct and safe.</p>
-      <p class="rv" style="--d:.1s">Beyond client work, I build serverless backends on <b>AWS</b> — Lambda, DynamoDB, API Gateway and Bedrock — and small tools that save teams time. I like simple designs, clean APIs and systems that are cheap to run.</p>
+      <p class="rv">I'm an <b>Associate Prompt Engineer</b> at <b>Zensar Technologies</b> on the <b>NVIDIA</b> account, with hands-on experience in Generative AI, LLM evaluation, prompt engineering and AWS cloud.</p>
+      <p class="rv" style="--d:.1s">I build <b>agentic AI solutions</b> and serverless backends with Python, and deploy and secure applications on AWS using IAM and Git-based workflows. I'm <b>AWS Certified</b> as a Generative AI Developer – Professional and a Solutions Architect – Associate, with a strong base in Java, Python, SQL, data structures and OOP.</p>
       <div class="facts">
-        <div class="fact rv" style="--d:.1s"><b>NVIDIA</b><span>Client account at Zensar</span></div>
-        <a class="fact rv" style="--d:.2s;text-decoration:none" href="#activities"><b data-n="2">0</b><span>AWS certifications</span></a>
-        <div class="fact rv" style="--d:.3s"><b data-n="2026">0</b><span>MCA, MIT ADT University</span></div>
+        <a class="fact rv" style="--d:.1s" href="#experience"><b>NVIDIA</b><span>Client account at Zensar</span></a>
+        <a class="fact rv" style="--d:.2s" href="#certifications"><b data-n="4">0</b><span>Professional certifications</span></a>
+        <a class="fact rv" style="--d:.3s" href="#certifications"><b>AIR <span data-n="6" style="font:inherit;color:inherit">0</span></b><span>All India AINCAT 2026</span></a>
       </div>
     </div>
   </div>
@@ -162,61 +163,33 @@ header.sc{border-bottom-color:var(--line)}
 .where{color:var(--ac);font-weight:600;margin-bottom:14px}
 .job ul{margin:0;padding-left:20px;color:var(--soft)}
 .job li{margin-bottom:6px}
-@media(max-width:700px){.job{grid-template-columns:minmax(0,1fr);gap:8px;padding:24px}}
+.sub2{font-size:22px;margin:48px 0 20px}
+@media(max-width:700px){.job{grid-template-columns:minmax(0,1fr);gap:8px;padding:24px}.job:hover{transform:translateY(-4px)}}
 </style>
 <section id="experience">
   <div class="wrap">
     <div class="rv"><div class="kick">Experience</div><h2>Where I've worked and studied</h2></div>
-    <div class="tl">
-      <article class="job rv">
-        <div class="when">Present</div>
-        <div>
-          <h3>Associate Prompt Engineer</h3>
-          <div class="where">Zensar Technologies · Client: NVIDIA</div>
-          <ul>
-            <li>Write, test and improve prompts for large language models used by the NVIDIA team.</li>
-            <li>Review model answers for accuracy, tone and safety, and share clear findings.</li>
-            <li>Earned two Zensar-sponsored AWS certifications.</li>
-          </ul>
-        </div>
-      </article>
-      <article class="job rv" style="--d:.1s">
-        <div class="when">Month YYYY – Month YYYY</div>
-        <div>
-          <h3>Internship role</h3>
-          <div class="where">Company name · Internship</div>
-          <ul>
-            <li>What you worked on during the internship.</li>
-            <li>Tools or technologies you used, and one result you achieved.</li>
-          </ul>
-        </div>
-      </article>
-      <article class="job rv" style="--d:.2s">
-        <div class="when">Graduating 2026</div>
-        <div>
-          <h3>Master of Computer Applications (MCA)</h3>
-          <div class="where">MIT ADT University, Pune</div>
-          <ul><li>Focus on backend development, cloud computing and applied AI.</li></ul>
-        </div>
-      </article>
-    </div>
+    <div class="tl" id="jobs"></div>
+    <h3 class="sub2 rv">Education</h3>
+    <div class="tl" id="edu"></div>
   </div>
 </section>
 
 <style>
 .projects{background:var(--alt)}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.proj{position:relative;border-radius:22px;padding:1px;background:var(--line);transition:transform .2s ease-out;transform-style:preserve-3d;will-change:transform}
+.proj{position:relative;border-radius:22px;padding:1px;background:var(--line);transform-style:preserve-3d;will-change:transform}
 .proj::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(420px circle at var(--x,50%) var(--y,50%),var(--ac),var(--ac2) 35%,transparent 60%);opacity:0;transition:opacity .4s}
 .proj:hover::before{opacity:1}
 .in2{position:relative;height:100%;border-radius:21px;background:var(--card);padding:30px;display:flex;flex-direction:column;overflow:hidden}
 .in2::after{content:"";position:absolute;inset:0;background:radial-gradient(300px circle at var(--x,50%) var(--y,50%),color-mix(in srgb,var(--ac) 10%,transparent),transparent 70%);opacity:0;transition:opacity .4s;pointer-events:none}
 .proj:hover .in2::after{opacity:1}
-.num{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--alt);margin-bottom:22px;transition:background .4s,color .4s,transform .4s}
+.num{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--alt);margin-bottom:22px;font-weight:600;transition:background .4s,color .4s,transform .4s}
 .proj:hover .num{background:var(--ac);color:#fff;transform:rotate(-8deg) scale(1.08)}
 .proj h3{font-size:24px;margin-bottom:4px}
 .proj .sub{color:var(--ac);font-weight:600;font-size:14px;margin-bottom:14px}
-.proj p{margin:0 0 20px;color:var(--soft)}
+.proj ul{margin:0 0 20px;padding-left:18px;color:var(--soft);font-size:15px}
+.proj li{margin-bottom:6px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .chips span{font-size:13px;font-weight:500;padding:5px 12px;border-radius:8px;background:var(--alt);border:1px solid var(--line)}
 .plinks{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;position:relative;z-index:1}
@@ -236,7 +209,7 @@ header.sc{border-bottom-color:var(--line)}
 </section>
 
 <style>
-.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .grp{border:1px solid var(--line);border-radius:20px;padding:26px;background:var(--card);transition:transform .4s,box-shadow .4s}
 .grp:hover{transform:translateY(-6px);box-shadow:0 24px 48px -28px rgba(20,30,80,.35)}
 .grp h3{font-size:18px;margin-bottom:16px}
@@ -244,7 +217,7 @@ header.sc{border-bottom-color:var(--line)}
 .tags span{font-size:14px;padding:7px 12px;border-radius:9px;background:var(--alt);border:1px solid var(--line);transition:transform .25s,background .25s,color .25s,border-color .25s;cursor:default}
 .tags span:hover{transform:translateY(-3px);background:var(--ac);border-color:var(--ac);color:#fff}
 @media(max-width:980px){.sk{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-@media(max-width:520px){.sk{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.sk{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="skills">
   <div class="wrap">
@@ -257,30 +230,25 @@ header.sc{border-bottom-color:var(--line)}
 .acts{background:var(--alt)}
 .acts h3.sec{font-size:22px;margin:0 0 18px}
 .cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-bottom:56px}
-.cert,.act{position:relative;overflow:hidden;display:flex;gap:20px;align-items:flex-start;padding:28px;border-radius:20px;border:1px solid var(--line);background:var(--card)}
-.cert::before,.act::before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,color-mix(in srgb,var(--ac) 12%,transparent) 50%,transparent 70%);transform:translateX(-100%);transition:transform .8s;pointer-events:none}
-.cert:hover::before,.act:hover::before{transform:translateX(100%)}
-.cert:hover,.act:hover{transform:translateY(-6px);border-color:var(--ac);box-shadow:0 24px 48px -28px color-mix(in srgb,var(--ac) 60%,transparent)}
-.badge{flex:none;width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--ink);color:var(--bg);font:800 15px Manrope,sans-serif;transition:transform .5s}
-.cert:hover .badge,.act:hover .badge{transform:rotate(-10deg) scale(1.08);background:var(--ac);color:#fff}
-.cert h4,.act h4{font:800 19px/1.25 Manrope,sans-serif;margin:0 0 4px}
-.cert p,.act p{margin:0 0 16px;color:var(--soft);font-size:15px}
-.act p{margin:0}
-@media(max-width:760px){.cgrid{grid-template-columns:minmax(0,1fr)}.cert,.act{padding:22px;gap:16px}}
+.cgrid:last-child{margin-bottom:0}
+.cert{position:relative;overflow:hidden;display:flex;gap:20px;align-items:flex-start;padding:28px;border-radius:20px;border:1px solid var(--line);background:var(--card)}
+.cert::before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,color-mix(in srgb,var(--ac) 12%,transparent) 50%,transparent 70%);transform:translateX(-100%);transition:transform .8s;pointer-events:none}
+.cert:hover::before{transform:translateX(100%)}
+.cert:hover{transform:translateY(-6px);border-color:var(--ac);box-shadow:0 24px 48px -28px color-mix(in srgb,var(--ac) 60%,transparent)}
+.badge{flex:none;width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--ink);color:var(--bg);font:800 14px Manrope,sans-serif;transition:transform .5s,background .5s,color .5s}
+.cert:hover .badge{transform:rotate(-10deg) scale(1.08);background:var(--ac);color:#fff}
+.cert h4{font:800 19px/1.25 Manrope,sans-serif;margin:0 0 4px}
+.cert p{margin:0 0 16px;color:var(--soft);font-size:15px}
+.cert p:last-child{margin:0}
+@media(max-width:760px){.cgrid{grid-template-columns:minmax(0,1fr)}.cert{padding:22px;gap:16px}}
 </style>
-<section class="acts" id="activities">
+<section class="acts" id="certifications">
   <div class="wrap">
-    <div class="rv"><div class="kick">Certifications & activities</div><h2>Beyond the day job</h2></div>
+    <div class="rv"><div class="kick">Certifications & achievements</div><h2>Beyond the day job</h2></div>
     <h3 class="sec rv">Certifications</h3>
     <div class="cgrid" id="certs"></div>
-    <h3 class="sec rv">Other activities</h3>
-    <div class="act rv">
-      <div class="badge">AI</div>
-      <div>
-        <h4>ZenSpark AI Hackathon · Zensar Technologies</h4>
-        <p>Took part in the ZenSpark AI Hackathon organised by Zensar, where I worked on the AR-Health-Score project.</p>
-      </div>
-    </div>
+    <h3 class="sec rv">Achievements & activities</h3>
+    <div class="cgrid" id="acts"></div>
   </div>
 </section>
 
@@ -298,7 +266,6 @@ header.sc{border-bottom-color:var(--line)}
 .cl b svg{transition:transform .35s}
 .cl a:hover b svg{transform:translate(4px,-4px)}
 .cl small{display:block;color:#9aa3b2;margin-top:6px;overflow-wrap:anywhere;font-size:14px}
-.note{font-size:13px;color:#7d8596;margin-top:18px}
 footer{background:#0b0d12;color:#7d8596;font-size:14px;padding:24px 0;border-top:1px solid #1d2230}
 @media(max-width:760px){.cl{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -306,53 +273,101 @@ footer{background:#0b0d12;color:#7d8596;font-size:14px;padding:24px 0;border-top
   <div class="wrap">
     <div class="kick rv">Contact</div>
     <h2 class="rv" style="--d:.08s">Let's build something together</h2>
-    <p class="rv" style="--d:.16s">I'm interested in backend, cloud and AI engineering roles. Send me a message — I reply quickly.</p>
+    <p class="rv" style="--d:.16s">I'm interested in Generative AI, cloud and backend engineering roles. Send me a message — I reply quickly.</p>
     <div class="cl" id="cl"></div>
-    <div class="note">Contact links are placeholders — replace them with your own.</div>
   </div>
 </section>
 <footer><div class="wrap">© 2026 Shreyas Dumbhare</div></footer>
 
 <script>
 {
-/* ===== EDIT YOUR PROJECT LINKS HERE =====
-   Paste your deployed link between the quotes in "live" (and "code" for GitHub).
-   Leave it empty ("") to show "Coming soon". */
-const projects=[
- {n:"DocShieldAI",s:"AI document fraud detection",live:"",code:"",p:"An AI agent that checks payslips, bank statements, PF passbooks and Form 16 against each other to spot edited numbers, fonts and metadata, then writes a risk report.",t:["Bedrock AgentCore","Lambda","S3","Python","Streamlit","EC2"]},
- {n:"TeamPing",s:"Chrome extension",live:"",code:"",p:"Sends scheduled reminder messages to team chats in Microsoft Teams web — every few hours or daily — so nobody misses a standup or update.",t:["JavaScript","Chrome Extensions","Scheduling"]},
- {n:"AR-Health-Score",s:"ZenSpark AI Hackathon, Zensar",live:"",code:"",p:"An AI project I designed and built during Zensar's internal ZenSpark AI Hackathon.",t:["GenAI","Hackathon"]}
+/* ===== EXPERIENCE ===== */
+const jobs=[
+ {w:"Apr 2026 – Present",r:"Associate Prompt Engineer",c:"Zensar Technologies, Pune · Client: NVIDIA",b:[
+  "Designed and optimized prompt workflows for enterprise Generative AI applications using NVIDIA Cosmos and foundation models.",
+  "Evaluated LLM outputs for factual accuracy, reasoning quality, consistency and hallucination detection using structured evaluation frameworks.",
+  "Analyzed prompt performance, compared model responses and identified patterns to improve response quality and reliability.",
+  "Worked with databases, Retrieval-Augmented Generation (RAG) and prompt engineering techniques to improve information retrieval.",
+  "Collaborated with AI researchers, developers and cross-functional teams to support enterprise AI deployments."]},
+ {w:"Jun 2025 – Aug 2025",r:"DevOps Intern",c:"Neave Tech, Nagpur",b:[
+  "Deployed and hosted a full-stack book marketplace on AWS EC2 (Linux), configuring the web server and process management for high availability.",
+  "Configured Amazon S3 for scalable static asset storage and delivery, reducing server load and improving page load time.",
+  "Implemented Git and GitHub workflows with branching strategies and pull requests to streamline collaboration and code reviews.",
+  "Automated application deployment and server configuration, cutting manual release effort and deployment time.",
+  "Secured cloud resources with AWS IAM using least-privilege, role-based access and policies for EC2 and S3."]}
 ];
-/* ===== EDIT YOUR AWS CERTIFICATES HERE =====
-   Put the certificate name in "n" and paste the certificate link in "link". */
-const certs=[
- {n:"AWS Certification 1",by:"Amazon Web Services · Sponsored by Zensar",link:""},
- {n:"AWS Certification 2",by:"Amazon Web Services · Sponsored by Zensar",link:""}
+const edu=[
+ {w:"2024 – 2026",r:"Master of Computer Applications (MCA)",c:"MIT ADT University · CGPA 8.1",b:[]},
+ {w:"2021 – 2024",r:"Bachelor of Commerce in Computer Applications",c:"City Premier College, Nagpur · CGPA 8.7",b:[]}
 ];
-const contacts=[
- {n:"Email",v:"your.email@example.com",h:"mailto:your.email@example.com"},
- {n:"LinkedIn",v:"linkedin.com/in/your-profile",h:"https://www.linkedin.com/"},
- {n:"GitHub",v:"github.com/your-username",h:"https://github.com/"}
-];
-const skills=[
- {h:"Languages & Frameworks",i:["Python","Django","REST APIs","JavaScript"]},
- {h:"AWS Cloud",i:["Amazon Bedrock AgentCore","AgentCore Gateway (MCP)","AgentCore Observability","Agent evaluations","Amazon Nova Pro","Lambda","S3","EC2","DynamoDB","API Gateway","EventBridge","IAM","CloudShell","Boto3"]},
- {h:"AI & GenAI",i:["Prompt engineering","LLM evaluation","Amazon Bedrock","AI agents","MCP tools"]},
- {h:"Tools",i:["Git & GitHub","Linux","Streamlit","Chrome Extensions"]}
-];
-const arrow='<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 11L11 5M6 5h5v5"/></svg>';
 
-document.getElementById('grid').innerHTML=projects.map((x,i)=>`<article class="proj rv" style="--d:${i*.12}s"><div class="in2">
-<div class="num">${String(i+1).padStart(2,'0')}</div><h3>${x.n}</h3><div class="sub">${x.s}</div><p>${x.p}</p>
+/* ===== PROJECTS — paste your deployed link in "live" and GitHub link in "code" ===== */
+const projects=[
+ {n:"DocShieldAI",s:"AI-powered document fraud detection",live:"",code:"",b:[
+  "Agentic system on AWS Bedrock AgentCore Harness (Amazon Nova Pro) that cross-checks 3 payslips, a bank statement, a PF passbook and Form 16 against each other and real-document references.",
+  "3 Python Lambda tools (DocumentReader, DocumentVerifier, ReportWriter) exposed through AgentCore Gateway (MCP), with data and reports in Amazon S3.",
+  "All scoring and decisions run in deterministic code, so results are consistent and repeatable.",
+  "Streamlit app on EC2, secured with an encrypted HTTPS-only S3 bucket, least-privilege IAM per Lambda and CloudWatch logs."],
+  t:["Bedrock AgentCore","Amazon Nova Pro","Lambda","MCP","S3","EC2","Streamlit"]},
+ {n:"TeamPing",s:"Chrome extension for Microsoft Teams",live:"",code:"",b:[
+  "Automatically sends scheduled reminder messages (every 2 hours or daily) to team chats in Microsoft Teams web.",
+  "Used by my own team and shared with peers; submitted to the Chrome Web Store for public release."],
+  t:["JavaScript","Chrome Extensions","Scheduling"]},
+ {n:"Employee Management System",s:"Java · JDBC · MySQL",live:"",code:"",b:[
+  "Desktop app in core Java to manage employee records, departments and attendance.",
+  "Normalized MySQL schema with primary/foreign keys for employee, department and salary data.",
+  "CRUD through JDBC prepared statements with validation and exception handling; model, DAO and service layers."],
+  t:["Java","JDBC","MySQL","OOP"]}
+];
+
+/* ===== SKILLS ===== */
+const skills=[
+ {h:"Languages",i:["Java","Python","SQL"]},
+ {h:"Generative AI",i:["Agentic AI","Prompt Engineering","LLM Evaluation","RAG","MCP (Model Context Protocol)"]},
+ {h:"AWS Cloud",i:["Bedrock AgentCore","AgentCore Gateway","AgentCore Observability","Amazon Nova","EC2","S3","Lambda","API Gateway","DynamoDB","IAM","CloudWatch"]},
+ {h:"Databases",i:["MySQL","Database Design & Normalization","Joins, Triggers, Transactions","JDBC"]},
+ {h:"DevOps & Tools",i:["Linux","Git","GitHub","Streamlit"]},
+ {h:"Core CS",i:["Data Structures & Algorithms","Object-Oriented Programming","SDLC"]}
+];
+
+/* ===== CERTIFICATIONS ===== */
+const certs=[
+ {n:"AWS Certified Generative AI Developer – Professional",by:"Amazon Web Services",tag:"AWS",link:"https://drive.google.com/file/d/1QntgjMVxVBv2IRyPAZ2LpXH8zcJr0GtQ/view?usp=sharing"},
+ {n:"AWS Certified Solutions Architect – Associate",by:"Amazon Web Services",tag:"AWS",link:"https://drive.google.com/file/d/1CSOQB0e8-2T2Wt_bNOQSlncJa4Ikkc69/view?usp=sharing"},
+ {n:"Oracle Cloud Infrastructure 2025 Foundations Associate",by:"Oracle",tag:"OCI",link:"https://catalog-education.oracle.com/ords/certview/sharebadge?id=91677304AE336DC2B512E8F4BEB9FA92CDB3F92A1E730A7E428B02A98E64F770"},
+ {n:"Agentic AI Certified Foundations Associate",by:"Oracle",tag:"AI",link:"https://catalog-education.oracle.com/pls/certview/sharebadge?id=58F82F735D69B2B8BCD347E5D44BAF545E259C8F814B1DA1C5A53F6CA9DCC0A7"}
+];
+const acts=[
+ {n:"AIR 6th — All India AINCAT 2026",by:"Ranked 6th across India in the AINCAT 2026 assessment.",tag:"#6",link:"https://www.naukri.com/campus/certificates/nc_ai_ncat_achievement_may_2026/v0/6a1d9af0452c5e038adfc1d0?utm_source=certificate&utm_medium=copy&utm_campaign=6a1d9af0452c5e038adfc1d0"},
+ {n:"ZenSpark AI Hackathon · Zensar",by:"Took part in the ZenSpark AI Hackathon organised by Zensar, where I worked on the AR-Health-Score project.",tag:"AI",link:""}
+];
+
+/* ===== CONTACT ===== */
+const contacts=[
+ {n:"Email",v:"shreyasdumbhare1403@gmail.com",h:"mailto:shreyasdumbhare1403@gmail.com"},
+ {n:"LinkedIn",v:"linkedin.com/in/shreyasdumbhare",h:"https://www.linkedin.com/in/shreyasdumbhare/"},
+ {n:"GitHub",v:"github.com/Shreyas1403",h:"https://github.com/Shreyas1403"}
+];
+
+const arrow='<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 11L11 5M6 5h5v5"/></svg>';
+const $=id=>document.getElementById(id);
+const jobHTML=(j,i)=>`<article class="job rv" style="--d:${i*.1}s"><div class="when">${j.w}</div><div><h3>${j.r}</h3><div class="where">${j.c}</div>${j.b.length?`<ul>${j.b.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</div></article>`;
+$('jobs').innerHTML=jobs.map(jobHTML).join('');
+$('edu').innerHTML=edu.map(jobHTML).join('');
+
+$('grid').innerHTML=projects.map((x,i)=>`<article class="proj rv" style="--d:${i*.12}s"><div class="in2">
+<div class="num">${String(i+1).padStart(2,'0')}</div><h3>${x.n}</h3><div class="sub">${x.s}</div><ul>${x.b.map(b=>`<li>${b}</li>`).join('')}</ul>
 <div class="chips">${x.t.map(t=>`<span>${t}</span>`).join('')}</div>
 <div class="plinks">${x.live?`<a class="pl live" href="${x.live}" target="_blank" rel="noopener">Live demo ${arrow}</a>`:`<span class="pl off">Live demo · coming soon</span>`}${x.code?`<a class="pl" href="${x.code}" target="_blank" rel="noopener">Source code ${arrow}</a>`:''}</div>
 </div></article>`).join('');
 
-document.getElementById('sk').innerHTML=skills.map((g,i)=>`<div class="grp rv" style="--d:${i*.1}s"><h3>${g.h}</h3><div class="tags">${g.i.map(t=>`<span>${t}</span>`).join('')}</div></div>`).join('');
+$('sk').innerHTML=skills.map((g,i)=>`<div class="grp rv" style="--d:${(i%3)*.1}s"><h3>${g.h}</h3><div class="tags">${g.i.map(t=>`<span>${t}</span>`).join('')}</div></div>`).join('');
 
-document.getElementById('certs').innerHTML=certs.map((c,i)=>`<div class="cert rv" style="--d:${i*.12}s"><div class="badge">AWS</div><div><h4>${c.n}</h4><p>${c.by}</p>${c.link?`<a class="pl live" href="${c.link}" target="_blank" rel="noopener">View certificate ${arrow}</a>`:`<span class="pl off">Certificate link · coming soon</span>`}</div></div>`).join('');
+const certHTML=(c,i)=>`<div class="cert rv" style="--d:${(i%2)*.12}s"><div class="badge">${c.tag}</div><div><h4>${c.n}</h4><p>${c.by}</p>${c.link?`<a class="pl live" href="${c.link}" target="_blank" rel="noopener">View certificate ${arrow}</a>`:''}</div></div>`;
+$('certs').innerHTML=certs.map(certHTML).join('');
+$('acts').innerHTML=acts.map(certHTML).join('');
 
-document.getElementById('cl').innerHTML=contacts.map((c,i)=>`<a class="rv" style="--d:${.2+i*.1}s" href="${c.h}" target="_blank" rel="noopener"><b>${c.n} ${arrow}</b><small>${c.v}</small></a>`).join('');
+$('cl').innerHTML=contacts.map((c,i)=>`<a class="rv" style="--d:${.2+i*.1}s" href="${c.h}" target="_blank" rel="noopener"><b>${c.n} ${arrow}</b><small>${c.v}</small></a>`).join('');
 
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -365,8 +380,8 @@ if('IntersectionObserver' in window&&!reduce){
 
 /* number count-up */
 const nums=document.querySelectorAll('[data-n]');
-const count=el=>{const end=+el.dataset.n;if(reduce){el.textContent=end;return}const start=end>100?end-40:0,t0=performance.now();
- const step=t=>{const p=Math.min((t-t0)/1400,1),e=1-Math.pow(1-p,3);el.textContent=Math.round(start+(end-start)*e)+(end<10?'×':'');if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const count=el=>{const end=+el.dataset.n;if(reduce){el.textContent=end;return}const t0=performance.now();
+ const step=t=>{const p=Math.min((t-t0)/1200,1),e=1-Math.pow(1-p,3);el.textContent=Math.round(end*e);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
 if('IntersectionObserver' in window){const no=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){count(e.target);no.unobserve(e.target)}}),{threshold:.6});nums.forEach(n=>no.observe(n))}
 else nums.forEach(n=>n.textContent=n.dataset.n);
 
@@ -374,17 +389,17 @@ else nums.forEach(n=>n.textContent=n.dataset.n);
 document.querySelectorAll('.proj').forEach(card=>{
  card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
   card.style.setProperty('--x',x+'px');card.style.setProperty('--y',y+'px');
-  if(!reduce&&e.pointerType==='mouse')card.style.transform=`perspective(900px) rotateX(${(y/r.height-.5)*-8}deg) rotateY(${(x/r.width-.5)*8}deg) translateY(-6px)`});
+  if(!reduce&&e.pointerType==='mouse')card.style.transform=`perspective(900px) rotateX(${(y/r.height-.5)*-6}deg) rotateY(${(x/r.width-.5)*6}deg) translateY(-6px)`});
  card.addEventListener('pointerleave',()=>{card.style.transform=''});
 });
 
 /* scroll progress + header border */
-const bar=document.getElementById('bar'),hdr=document.getElementById('hdr');
+const bar=$('bar'),hdr=$('hdr');
 const onScroll=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;bar.style.transform=`scaleX(${max>0?h.scrollTop/max:0})`;hdr.classList.toggle('sc',h.scrollTop>10)};
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 
 /* mobile menu */
-const menu=document.getElementById('menu'),links=document.getElementById('links');
+const menu=$('menu'),links=$('links');
 menu.addEventListener('click',()=>{const o=links.classList.toggle('open');menu.setAttribute('aria-expanded',o);menu.textContent=o?'Close':'Menu'});
 links.addEventListener('click',e=>{if(e.target.tagName==='A'){links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='Menu'}});
 }
