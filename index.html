@@ -13,8 +13,8 @@ document.documentElement.classList.add('js');
 try{const t=localStorage.getItem('theme');document.documentElement.dataset.mode=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){document.documentElement.dataset.mode=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}
 </script>
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1115);--alt:light-dark(#f7f7f8,#15181d);--card:light-dark(#ffffff,#1a1d23);--ink:light-dark(#111318,#ececee);--soft:light-dark(#5f6470,#9da3ae);--line:light-dark(#e6e7ea,#2a2e36);--ac:light-dark(#0f766e,#5eb8ae);--acbg:light-dark(#e8f3f2,#1b2a29)}
-:root[data-mode=light]{color-scheme:light}:root[data-mode=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#ffffff;--alt:#f7f7f8;--card:#ffffff;--ink:#111318;--soft:#5f6470;--line:#e6e7ea;--ac:#0f766e;--acbg:#e8f3f2}
+:root[data-mode=dark]{color-scheme:dark;--bg:#0f1115;--alt:#15181d;--card:#1a1d23;--ink:#ececee;--soft:#9da3ae;--line:#2a2e36;--ac:#5eb8ae;--acbg:#1b2a29}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip;transition:background .3s,color .3s}
@@ -105,7 +105,8 @@ header.sc{border-bottom-color:var(--line)}
 .bcard:hover{transform:none;box-shadow:none;border-color:var(--line)}
 .bcard h3{font-size:17px;margin-bottom:20px}
 .bgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:center;justify-items:center}
-.bgrid img{display:block;width:100%;max-width:150px;height:auto}
+.bgrid img{display:block;height:160px;width:auto;max-width:100%;object-fit:contain}
+@media(max-width:900px){.bgrid img{height:130px}}
 @media(max-width:900px){.bgrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}}
 @media(max-width:560px){.bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
@@ -133,7 +134,7 @@ header.sc{border-bottom-color:var(--line)}
       <div class="bgrid">
         <img src="aws-genai.png" alt="AWS Certified Generative AI Developer – Professional" width="150" height="173">
         <img src="aws-sa.png" alt="AWS Certified Solutions Architect – Associate" width="150" height="173">
-        <img src="oci-ai.png" alt="Oracle Cloud Infrastructure 2025 AI Foundations Associate" width="150" height="161">
+        <img src="oci-ai.png" alt="Oracle Cloud Infrastructure 2025 Certified Foundations Associate" width="150" height="161">
         <img src="oracle-agentic.png" alt="Oracle Agentic AI Foundations Associate 2026" width="150" height="161">
       </div>
     </aside>
