@@ -159,7 +159,7 @@ header.sc{border-bottom-color:var(--line)}
 </section>
 
 <style>
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .proj{padding:26px;display:flex;flex-direction:column}
 .num{font:600 13px Inter,sans-serif;color:var(--ac);margin-bottom:14px}
 .proj h3{font-size:21px;margin-bottom:4px}
@@ -176,7 +176,6 @@ header.sc{border-bottom-color:var(--line)}
 .pl.off{color:var(--soft);cursor:default;border-style:dashed}
 .pl svg{transition:transform .3s}
 .pl:hover svg{transform:translate(2px,-2px)}
-@media(max-width:980px){.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media(max-width:640px){.grid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="projects">
@@ -285,24 +284,30 @@ const projects=[
   "All scoring and decisions run in deterministic code, so results are consistent and repeatable.",
   "Streamlit app on EC2, secured with an encrypted HTTPS-only S3 bucket, least-privilege IAM per Lambda and CloudWatch logs."],
   t:["Bedrock AgentCore","Amazon Nova Pro","Lambda","MCP","S3","EC2","Streamlit"]},
- {n:"TeamPing",s:"Chrome extension for Microsoft Teams",live:"",code:"",b:[
-  "Automatically sends scheduled reminder messages (every 2 hours or daily) to team chats in Microsoft Teams web.",
-  "Used by my own team and shared with peers; submitted to the Chrome Web Store for public release."],
-  t:["JavaScript","Chrome Extensions","Scheduling"]},
- {n:"Employee Management System",s:"Java · JDBC · MySQL",live:"",code:"",b:[
-  "Desktop app in core Java to manage employee records, departments and attendance.",
-  "Normalized MySQL schema with primary/foreign keys for employee, department and salary data.",
-  "CRUD through JDBC prepared statements with validation and exception handling; model, DAO and service layers."],
-  t:["Java","JDBC","MySQL","OOP"]}
+ {n:"PayMatch",s:"Payment reconciliation app · Java",live:"",code:"https://github.com/Shreyas1403/paymatch",b:[
+  "Compares a shop's payment list with the bank's list and flags missing, duplicate and mismatched payments.",
+  "Matches payments by ID with a HashMap and compares amounts exactly with BigDecimal; skips bad CSV rows with clear messages.",
+  "Saves results to MySQL with JDBC batch inserts in one transaction, so a failed run saves nothing; exports problems to CSV.",
+  "Tested with JUnit 5 against a real MySQL database on every push using GitHub Actions; handles 100,000-row test files."],
+  t:["Java 17","JDBC","MySQL","HikariCP","Maven","JUnit 5","GitHub Actions"]},
+ {n:"ClinixRx",s:"Prescription maker for doctors",live:"",code:"https://github.com/Shreyas1403/clinixrx",b:[
+  "Web app where doctors fill a simple form and get a clean, printable prescription PDF.",
+  "Safety alerts while writing the prescription, and a QR code to check the prescription is genuine.",
+  "Medicine timetable for patients in Hindi and Marathi."],
+  t:["HTML","CSS","JavaScript","PDF","QR code"]},
+ {n:"TeamPing",s:"Chrome extension for Microsoft Teams",live:"",code:"https://github.com/Shreyas1403/teamping",b:[
+  "Automatically sends scheduled reminder messages (every few hours, daily or overnight) to team chats in Microsoft Teams web.",
+  "Used by my own team and shared with peers; published on the Chrome Web Store."],
+  t:["JavaScript","Chrome Extensions","Scheduling"]}
 ];
 
 /* ===== SKILLS ===== */
 const skills=[
- {h:"Languages",i:["Java","Python","SQL"]},
+ {h:"Languages",i:["Java","Python","SQL","JavaScript","HTML","CSS"]},
  {h:"Generative AI",i:["Agentic AI","Prompt Engineering","LLM Evaluation","RAG","MCP (Model Context Protocol)"]},
  {h:"AWS Cloud",i:["Bedrock AgentCore","AgentCore Gateway","AgentCore Observability","Amazon Nova","EC2","S3","Lambda","API Gateway","DynamoDB","IAM","CloudWatch"]},
- {h:"Databases",i:["MySQL","Database Design & Normalization","Joins, Triggers, Transactions","JDBC"]},
- {h:"DevOps & Tools",i:["Linux","Git","GitHub","Streamlit"]},
+ {h:"Databases",i:["MySQL","HikariCP","Database Design & Normalization","Joins, Triggers, Transactions","JDBC"]},
+ {h:"DevOps & Tools",i:["Linux","Git","GitHub","GitHub Actions","Maven","JUnit","Streamlit"]},
  {h:"Core CS",i:["Data Structures & Algorithms","Object-Oriented Programming","SDLC"]}
 ];
 
@@ -315,7 +320,7 @@ const certs=[
 ];
 const acts=[
  {n:"AIR 6th — All India AINCAT 2026",by:"Ranked 6th across India in the AINCAT 2026 assessment.",tag:"#6",link:"https://www.naukri.com/campus/certificates/nc_ai_ncat_achievement_may_2026/v0/6a1d9af0452c5e038adfc1d0?utm_source=certificate&utm_medium=copy&utm_campaign=6a1d9af0452c5e038adfc1d0"},
- {n:"ZenSpark AI Hackathon · Zensar",by:"Took part in the ZenSpark AI Hackathon organised by Zensar, where I worked on the AR-Health-Score project.",tag:"AI",link:""}
+ {n:"ZenSpark AI Hackathon · Zensar",by:"Took part in the ZenSpark AI Hackathon organised by Zensar, where I worked on the ZenLensX project.",tag:"AI",link:""}
 ];
 
 /* ===== CONTACT ===== */
